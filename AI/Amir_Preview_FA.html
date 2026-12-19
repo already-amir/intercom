@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اولین تصویر آیفون امیر | Luckfox Pico Plus</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#142e40;background:#f2f6f7;font:16px/2.1 Tahoma,"Noto Sans Arabic",Arial,sans-serif}
+main{width:min(920px,100%);margin:0 auto;background:white;padding:42px clamp(18px,5vw,62px);border-top:6px solid #08786d}
+header{font-weight:bold;font-size:13px;font-family:Arial,sans-serif;letter-spacing:1.6px;color:#007569;text-align:right}
+h1,h2{font-family:Tahoma,"Noto Kufi Arabic",Arial,sans-serif;line-height:1.8}
+h1{font-size:clamp(25px,4vw,36px);margin:6px 0 15px}
+h2{font-size:22px;color:#00665f;margin:18px 0}
+a{color:#006e69;text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:#bc4f17}
+nav{display:flex;flex-wrap:wrap;gap:7px 16px;padding:12px 0;font-weight:bold;font-size:14px}
+section{margin-top:24px;padding-top:5px;border-top:1px solid #c8d8dc}
+p{margin:14px 0;overflow-wrap:anywhere}
+main>p:nth-of-type(2){font-size:14px;border-right:3px solid #de9e38;background:#fff8e9;padding:8px 14px}
+ul{padding-right:22px}li{margin:7px 0;overflow-wrap:anywhere}
+pre,code{font:14px/1.8 "DejaVu Sans Mono",Consolas,monospace;direction:ltr;unicode-bidi:isolate}
+code{background:#e8f4f2;color:#075650;padding:1px 5px}
+pre{margin:17px 0;overflow-x:auto;background:#132d40;border-radius:8px;padding:16px 18px;text-align:left}
+pre code{color:#f3fbff;background:transparent;padding:0}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.9;overflow-wrap:anywhere}
+td,th{padding:9px 13px;text-align:right;vertical-align:top}
+th{background:#14374c;color:#fff}
+td{border-bottom:1px solid #d5e0e4}
+td:first-child{font-weight:bold}
+tr.odd{background:#f1f7f6}
+#step1 td:first-child,#step1 td:nth-child(2){font-family:monospace;font-size:15px}
+.colors{display:flex;margin-top:24px;line-height:1.8}
+.colors b{width:20%;font-size:14px;color:#304454;text-align:center;border-top:16px solid #e52d37;padding-top:5px}
+.colors b:nth-child(2){border-color:#0bb071}.colors b:nth-child(3){border-color:#2d6ee5}.colors b:nth-child(4){border-color:#fff;box-shadow:0 -1px 0 #ccc}.colors b:nth-child(5){border-color:#14191c}
+footer{border-top:1px solid #c8d8dc;margin-top:32px;padding-top:14px;font-size:14px}
+@media(max-width:600px){body{font-size:15px}main{padding-top:20px}td,th{padding:6px 5px;font-size:13px}table{table-layout:fixed}#step1 td:first-child,#step1 td:nth-child(2){font-size:13px}#step1 th:first-child{width:18%}#step1 th:nth-child(2){width:24%}pre,code{font-size:12px}h2{font-size:19px}}
+@media print{body{font-size:11pt}nav,footer{display:none}main{padding:0}section{break-before:page;border:none}#step1,#step3,#step5,#step9{break-before:auto}h2{break-after:avoid}pre,tr{break-inside:avoid}pre,code{white-space:pre-wrap;font-size:9pt}pre code,th{color:#111}td,th{font-size:10pt;padding:4px}}
+</style>
+<body id="top"><main><header dir="ltr">LUCKFOX PICO PLUS &nbsp; / &nbsp; RV1103 &nbsp; + &nbsp; GC9A01</header>
+<h1 id="اولین-تصویر-آیفون-امیر">اولین تصویر آیفون امیر</h1>
+<p>هدف این مرحله نمایش زندهٔ دوربین SC3336 روی نمایشگر ۲۴۰×۲۴۰ با کنترلر GC9A01 است. برد Luckfox Pico Plus با پردازندهٔ RV1103 و ایمیج رسمی Buildroot در نظر گرفته شده است. تمام دستورها را در ترمینال لینوکس کامپیوتر، از پوشهٔ پروژه اجرا کن. هر دستور با پیشوند <code>adb shell</code> روی برد اجرا می‌شود.</p>
+<p>این بسته کد منبع است. تست‌های تبدیل تصویر و کنترل جریان روی کامپیوتر و تست مسیر ارسال با ورودی و خروجی شبیه‌سازی‌شده انجام شده‌اند. کامپایل با SDK مقصد و آزمون روی برد واقعی هنوز انجام نشده است.</p>
+<p>اگر می‌خواهی خودت کد را بنویسی، اول بخش «تمرین» را بخوان. سپس هر مرحله را روی برد جداگانه تست کن. تا پایان آزمایش LCD حتی به OpenCV هم نیاز نداری.</p>
+<nav><a href="#step1">سیم‌کشی</a><a href="#step2">بررسی برد</a><a href="#step3">تست LCD</a><a href="#step4">تست دوربین</a><a href="#step5">تصویر زنده</a><a href="#step6">تمرین کد</a><a href="#step7">توسعه</a><a href="#step8">عیب‌یابی</a><a href="#step9">منابع</a></nav><section id="step1"><h2>۱. برد خاموش، سیم‌کشی کوتاه</h2>
+<p>برق را قطع کن. فلت دوربین را در سوکت CSI با ضامن باز جا بزن و ضامن را یکنواخت ببند. برای کابل استاندارد Pico Plus، طبق تصویر راهنمای CSI سازنده، قسمت آبی در سمت تراشه است. جهت کنتاکت‌های فلت و سازگاری پین‌آوت نسخهٔ دوربین خودت را پیش از وصل برق بررسی کن. عبارت Cam V2 به‌تنهایی پین‌آوت همهٔ سازنده‌ها را مشخص نمی‌کند.</p>
+<p>طبق نقشهٔ هدر Pico Plus، وقتی سمت قطعات روبه‌رویت و USB بالا است، پایهٔ ۱ بالای ستون چپ و پایهٔ ۴۰ بالای ستون راست است. شماره‌ها را با نوشته‌های روی برد تطبیق بده. در جدول، عدد ستون دوم شمارهٔ فیزیکی هدر است. برای مثال، در کد مقدار DC برابر ۳۴ است و سیم آن به پایهٔ ۱۱ می‌رود.</p>
+<table>
+<thead>
+<tr class="header">
+<th>روی LCD</th>
+<th style="text-align: right;">هدر Pico Plus</th>
+<th>کاربرد</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>RST</td>
+<td style="text-align: right;">16</td>
+<td>GPIO1_C3، شمارهٔ لینوکس 51</td>
+</tr>
+<tr class="even">
+<td>CS</td>
+<td style="text-align: right;">12</td>
+<td>SPI0_M0_CS0، انتخاب سخت‌افزاری</td>
+</tr>
+<tr class="odd">
+<td>DC</td>
+<td style="text-align: right;">11</td>
+<td>GPIO1_A2، شمارهٔ لینوکس 34</td>
+</tr>
+<tr class="even">
+<td>SDA</td>
+<td style="text-align: right;">15</td>
+<td>SPI0_M0_MOSI، دادهٔ خروجی برد</td>
+</tr>
+<tr class="odd">
+<td>SCL</td>
+<td style="text-align: right;">14</td>
+<td>SPI0_M0_CLK، کلاک</td>
+</tr>
+<tr class="even">
+<td>GND</td>
+<td style="text-align: right;">13</td>
+<td>زمین مشترک</td>
+</tr>
+<tr class="odd">
+<td>VCC</td>
+<td style="text-align: right;">36</td>
+<td>3V3_OUT در صورت سازگاری تغذیهٔ ماژول با ۳٫۳ ولت</td>
+</tr>
+</tbody>
+</table>
+<p>وجود SDA و SCL در این مدل هفت‌پایه به معنی I²C نیست. LCD فقط داده می‌گیرد. خط MISO در این اتصال استفاده نمی‌شود و پایهٔ آن را برای RST لازم داریم. سطح سیگنال‌ها ۳٫۳ ولت است. پیش از تغذیه، مشخصات ولتاژ و جریان ماژول را کنترل کن. پایهٔ 3V3_EN را با 3V3_OUT اشتباه نگیر. این نسخه پایهٔ جداگانه برای نور پس‌زمینه ندارد.</p>
+</section><section id="step2"><h2>۲. شناسایی قطعات از ترمینال</h2>
+<p>پس از روشن کردن برد و کامل شدن بوت این دستورها را بزن.</p>
+<pre class="bash"><code>adb devices
+adb shell sh &lt; check.sh</code></pre>
+<p>اسکریپت فقط وضعیت را می‌خواند. به دنبال نام برد، شناسایی sc3336، یک ورودی با نام دقیق rkisp_mainpath، وجود /dev/spidev0.0 و فایل /sys/class/gpio/export بگرد. اگر خروجی اسکریپت از ورودی استاندارد اجرا نشد، آن را با دستورهای زیر بفرست.</p>
+<pre class="bash"><code>adb push check.sh /tmp/amir-check.sh
+adb shell sh /tmp/amir-check.sh</code></pre>
+<p>اگر لازم است تنظیمات را عوض کنی، <code>adb shell</code> بزن و داخل آن <code>luckfox-config</code> را اجرا کن.</p>
+<ul>
+<li>در Advanced Options، بخش SPI، مجموعهٔ SPI0_M0 را روی حالت spidev با CLK و MOSI و CS0 فعال کن. MISO را غیرفعال بگذار. اگر منو سرعت می‌خواهد، ۸ مگاهرتز یعنی ۸۰۰۰۰۰۰ هرتز را انتخاب کن. ساعت واقعی ممکن است کمتر باشد.</li>
+<li>GPIO1_A2 و GPIO1_C3 را برای خروجی GPIO آزاد بگذار. اگر PWM یا کاربری دیگری این پایه‌ها را گرفته، آن تعارض را رفع کن. خود برنامه GPIOها را export می‌کند.</li>
+<li>برای همین CS0، درایور FBTFT را هم‌زمان فعال نکن. این کد به spidev دسترسی می‌خواهد.</li>
+<li>اگر CSI خاموش است، فعالش کن. تغییر CSI نیاز به راه‌اندازی دوباره دارد. پس از برگشت برد دوباره check.sh را اجرا کن. اگر فقط پارامتر SPI را اصلاح کرده‌ای معمولاً بررسی مجدد کافی است.</li>
+<li>اگر luckfox-config روی ایمیج موجود نیست، مدل و نسخهٔ کرنل و خروجی check.sh را نگه دار. وجود ابزار و روش تنظیم در نسخه‌های مختلف ایمیج فرق می‌کند. ابتدا ببین خود نودهای موردنیاز حاضرند یا نه.</li>
+</ul>
+</section><section id="step3"><h2>۳. اول پنج رنگ روی LCD</h2>
+<p>در ترمینال کامپیوتر، مسیر SDK خودت را به‌جای مسیر نمونه بگذار. فایل build.sh به پوشهٔ tools/linux/toolchain داخل همین SDK مراجعه می‌کند. مرحلهٔ LCD فقط به کامپایلر C احتیاج دارد.</p>
+<pre class="bash"><code>export SDK=&quot;$HOME/luckfox-pico&quot;
+bash build.sh lcd
+file build/lcd_test
+adb push build/lcd_test /tmp/lcd_test
+adb shell &#39;chmod 755 /tmp/lcd_test &amp;&amp; /tmp/lcd_test&#39;</code></pre><div class="colors"><b>قرمز</b><b>سبز</b><b>آبی</b><b>سفید</b><b>مشکی</b></div>
+<p>خروجی file باید ARM باشد. به صفحه نگاه کن. هر رنگ باید حدود یک ثانیه بماند و ترتیب قرمز، سبز، آبی، سفید، مشکی باشد. بعد از پایان برنامه ممکن است نور پس‌زمینه روشن بماند. چاپ نام رنگ‌ها در ترمینال به‌تنهایی تست موفق نیست، چون روی این سیم‌کشی LCD تأیید دریافت برنمی‌گرداند.</p>
+<p>اگر کارت به اینجا رسید، مسیر کامل انتقال رنگ از برنامه تا نمایشگر را آزمایش کرده‌ای. فعلاً به تنظیمات دوربین دست نزن تا این بخش درست کار کند.</p>
+</section><section id="step4"><h2>۴. دوربین به‌تنهایی</h2>
+<p>کتابخانهٔ مخصوص <strong>opencv-mobile برای luckfox-pico</strong> را از بخش Quick Steps در <a href="https://wiki.luckfox.com/Luckfox-Pico-Plus-Mini/opencv-mobile/">راهنمای Luckfox برای RV1103</a> بگیر. نام نسخه ممکن است با نمونهٔ داخل راهنما فرق کند. <a href="https://github.com/nihui/opencv-mobile/releases">انتشارهای سازندهٔ کتابخانه</a> هم در دسترس است. از بستهٔ مخصوص همین برد و toolchain استفاده کن. فایل‌های کتابخانه را داخل پوشهٔ پروژه روی کامپیوتر باز کن. وجود CMake نسخهٔ ۳٫۱۳ یا بالاتر، make و unzip را بررسی کن.</p>
+<pre class="bash"><code># Adjust this path if the archive is somewhere else. Use one matching archive.
+unzip &quot;$HOME&quot;/Downloads/opencv-mobile-*-luckfox-pico.zip
+bash build.sh
+file build/amir
+adb push build/amir /tmp/amir
+adb shell &#39;chmod 755 /tmp/amir&#39;
+adb shell &#39;pidof rkipc&#39;</code></pre>
+<p>اگر دستور آخر شمارهٔ فرایند چاپ کرد، برنامهٔ پیش‌فرض برد احتمالاً از دوربین استفاده می‌کند. فقط وقتی قطع موقت استریم پیش‌فرض اشکالی ندارد، آن را برای این آزمایش متوقف کن. تنظیمات راه‌اندازی خودکار دست‌نخورده می‌ماند. با بوت بعدی ایمیج استاندارد، سرویس معمولاً دوباره اجرا می‌شود.</p>
+<pre class="bash"><code>adb shell &#39;killall rkipc&#39;
+adb shell &#39;pidof rkipc&#39;</code></pre>
+<p>پس از آزاد شدن دوربین، برای تست، لنز را به سمت یک جسم رنگی بگیر. در این حالت LCD استفاده نمی‌شود. برنامه حدود سه ثانیه فریم می‌خواند تا نوردهی تنظیم شود و یک تصویر از همان کادر ۲۴۰×۲۴۰ ذخیره می‌کند.</p>
+<pre class="bash"><code>adb shell &#39;cd /tmp &amp;&amp; ./amir camera&#39;
+adb pull /tmp/amir-camera.bmp ./amir-camera.bmp
+xdg-open ./amir-camera.bmp</code></pre>
+<p>قبل از pull، پیام Saved amir-camera.bmp را در خروجی همان اجرا ببین تا عکس قبلی را اشتباه نگیری. هر بار تست camera همین نام را بازنویسی می‌کند. اگر دیگر به عکس روی برد نیاز نداری می‌توانی همان فایل آزمایشی را پاک کنی.</p>
+<pre class="bash"><code>adb shell &#39;rm -f /tmp/amir-camera.bmp&#39;</code></pre>
+<p>در بستهٔ مخصوص Luckfox، <code>cap.open(0)</code> انتخاب دوربین از طریق کتابخانه است. کتابخانه مسیر ISP را پیدا می‌کند و برای تنظیم نور و رنگ از RKAIQ استفاده می‌کند. عدد ۰ در این فراخوانی به معنی خواندن مستقیم فایل /dev/video0 نیست. نام rkisp_mainpath از شمارهٔ ثابت video11 یا video15 قابل‌اعتمادتر است.</p>
+</section><section id="step5"><h2>۵. تصویر زنده</h2>
+<p>اگر دو تست قبلی درست بودند و دوربین در اختیار rkipc نیست، این فرمان را اجرا کن.</p>
+<pre class="bash"><code>adb shell &#39;/tmp/amir live 60&#39;</code></pre>
+<p>دستت را جلوی لنز حرکت بده. دو ثانیه یک بار نرخ ارسال فریم در ترمینال چاپ می‌شود. در پایان باید تصویر محو شود. اگر از داخل یک شل تعاملی اجرا کرده‌ای با Ctrl+C هم می‌توانی درخواست توقف بدهی. اگر ارتباط ADB قطع شد این دستور را در ترمینال دیگری و پس از اتصال مجدد برای توقف معمولی برنامه به کار ببر.</p>
+<pre class="bash"><code>adb shell &#39;killall -TERM amir&#39;</code></pre>
+<p>زمان پیش‌فرض ۶۰ ثانیه از ثبت درخواست است. می‌توانی برای تست کوتاه از <code>/tmp/amir live 10</code> استفاده کنی. حالت live عکس یا فیلم ذخیره نمی‌کند و هیچ ارسال شبکه‌ای در این برنامه وجود ندارد. فایل‌های داخل /tmp را پس از ریبوت در صورت نیاز دوباره بفرست.</p>
+<p>یک فریم برابر ۲۴۰ × ۲۴۰ × ۲ یعنی ۱۱۵۲۰۰ بایت است. در کلاک ۸ مگاهرتز ارسال خود داده حداقل ۱۱۵٫۲ میلی‌ثانیه طول می‌کشد. سقف نظری نزدیک ۸٫۷ فریم بر ثانیه است. کار دوربین و پردازنده و درایور از سرعت واقعی کم می‌کنند. بعد از تست پایدار می‌توانی، در محدودهٔ مجاز ماژول و با سیم کوتاه، سرعت SPI را در تنظیم برد و SPI_HZ به ۱۶ مگاهرتز برسانی و دوباره کامپایل و تست کنی. اگر خطوط یا نویز دیدی به سرعت قبلی برگرد.</p>
+</section><section id="step6"><h2>۶. تمرین برای نوشتن کد از صفر</h2>
+<p>خواندن برنامه را از src/lcd_test.c شروع کن. جدول رجیسترهای کنترلر را فعلاً داخل درایور نگه دار تا بتوانی روی منطق تصویر تمرکز کنی. در یک کپی از پروژه تمرین‌های زیر را انجام بده.</p>
+<p>۱. رنگ چهارم را در آرایهٔ colors به زرد با مقدار <code>0xffe0</code> تغییر بده. اسم متناظر را هم به yellow تغییر بده. برنامهٔ LCD را بساز و اجرا کن. مقدار <code>0xf800</code> برای قرمز یعنی هر پنج بیت قرمز یک و بقیه صفر است. کلمهٔ ۱۶ بیتی به ترتیب بایت بالایی و پایینی ارسال می‌شود.</p>
+<p>۲. تابع render را در src/pixels.c بخوان. ورودی از نوع BGR است. یعنی به ازای هر پیکسل سه عدد به ترتیب آبی، سبز و قرمز می‌گیری. مبدأ سطر بعدی را از stride پیدا می‌کنیم، چون ممکن است بعد از آخرین پیکسل هر سطر چند بایت فاصله باشد. اگر عرض ۳۲۰ و ارتفاع ۲۴۰ باشد، ستون‌های ۴۰ تا ۲۷۹ کادر نمایش را پر می‌کنند. این روش دو طرف تصویر را می‌برد و نسبت ابعاد صورت حفظ می‌شود. در صفحهٔ گرد، چهار گوشه هم دیده نمی‌شوند. برای آیفون بعداً با یک نفر در لبهٔ کادر واقعی در، میدان دید را بررسی کن.</p>
+<pre class="c"><code>uint16_t pixel = (uint16_t)(((r &gt;&gt; 3) &lt;&lt; 11) |
+                            ((g &gt;&gt; 2) &lt;&lt; 5) |
+                             (b &gt;&gt; 3));
+*dst++ = (uint8_t)(pixel &gt;&gt; 8);
+*dst++ = (uint8_t)pixel;</code></pre>
+<p>برای تمرین، بدنهٔ تبدیل را خودت بازنویسی کن و روی کامپیوتر <code>bash test.sh</code> بزن. برای این تست به برد و OpenCV نیازی نیست. با کامپایلر C لینوکس و لینک‌کنندهٔ GNU اجرا می‌شود. اگر ترتیب قرمز و آبی یا محل برش را اشتباه کنی، باید یکی از آزمون‌ها متوقف شود.</p>
+<p>۳. سپس src/preview.c را باز کن. در نسخهٔ ساده فقط چهار کار داری. یک فریم را می‌گیری، آن را در حافظهٔ خودت تبدیل می‌کنی، فریم دریافتی را پس می‌دهی و سپس حافظهٔ خودت را برای LCD می‌فرستی. این قطعه فقط ترتیب کار در مسیر موفق را نشان می‌دهد. مدیریت زمان و خطا در فایل اصلی آمده است.</p>
+<pre class="c"><code>struct frame f;
+if (camera_read(&amp;f) == 1) {
+    int ok = render(&amp;f, &amp;v-&gt;pixels);
+    camera_release();
+    if (ok == 0) lcd_show(&amp;v-&gt;pixels);
+}</code></pre>
+<p>پس از camera_release دیگر به f.bgr دست نزن. بافر v-&gt;pixels مستقل است و می‌توانی بعداً در همین نقطه، پیش از lcd_show، ساعت یا وضعیت زنگ را به تصویر اضافه کنی. اگر خواندن موفق شد و هم‌زمان درخواست لغو رسید نیز باید همان فریم را یک بار پس بدهی.</p>
+<p>۴. حالا src/main.c را بخوان. ابتدا منابع را باز می‌کند، با هر دور حلقه یک قدم پیش می‌رود و در پایان مسیر خروج مشترک دارد. برای مثال، در تست زنده زمان نمایش را از ۶۰ به ۱۰ ثانیه تغییر بده و بررسی کن که ورود فریم‌های جدید زمان پایان پیش‌نمایش را عقب نمی‌اندازد.</p>
+</section><section id="step7"><h2>۷. اتصال آینده به مدل رویدادهای امیر</h2>
+<p>در این نسخه فرمان live نقش درخواست دستی پیش‌نمایش محلی را دارد. بخش‌های کامل ماشین حالت، احراز هویت، قفل، صدا، تماس و شبکه پیاده‌سازی نشده‌اند. برای توسعه، تفکیک زیر را نگه دار.</p>
+<table>
+<thead>
+<tr class="header">
+<th>قسمت</th>
+<th>امروز</th>
+<th>جایگاه در طرح مرجع</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>درخواست نمایش</td>
+<td>فرمان live و پایان مهلت در main.c</td>
+<td>C02 برای PREVIEW و C03 برای VIEW_END</td>
+</tr>
+<tr class="even">
+<td>گرفتن تصویر</td>
+<td>camera.h و camera.cpp</td>
+<td>V01 شروع، V04 آماده شدن، V07 فریم معتبر</td>
+</tr>
+<tr class="odd">
+<td>پردازش تصویر</td>
+<td>pixels.c</td>
+<td>تبدیل BGR به RGB565 و کادربندی بدون دسترسی به سخت‌افزار</td>
+</tr>
+<tr class="even">
+<td>ارائهٔ تصویر</td>
+<td>lcd.c و فراخوانی lcd_show</td>
+<td>U03 یا U07 برای ورود به LIVE و U11 برای خروج</td>
+</tr>
+<tr class="odd">
+<td>خطا</td>
+<td>خروج با VIDEO_BAD یا PANEL_BAD</td>
+<td>خطای دوربین V03 یا V06، خطای نمایش در LIVE برابر U10</td>
+</tr>
+<tr class="even">
+<td>پایان</td>
+<td>مخفی کردن و پاک کردن تصویر، بستن دوربین</td>
+<td>V05 برای قطع تقاضا و V09 پس از توقف تأییدشده</td>
+</tr>
+</tbody>
+</table>
+<p><strong>اولین گسترش پیشنهادی</strong> اضافه کردن یک دکمهٔ پیش‌نمایش است. برنامه در حالت انتظار بماند، با لبهٔ فشردن کلید پس از حذف لرزش یک درخواست ایجاد کند و با لغو یا اتمام ۶۰ ثانیه به انتظار برگردد. زمان پایان فقط موقع ورود به VIEW محاسبه شود. برای این کار نباید لازم باشد کد تبدیل رنگ یا جدول رجیسترهای LCD را ویرایش کنی.</p>
+<p><strong>وقتی مدل کامل را متصل کردی</strong> توابع تصمیم‌گیری در Amir_Events.c را از کد نمونهٔ <code>main</code> و <code>demo</code> جدا کن. ابتدا از ورودی‌ها یک عکس لحظه‌ای بساز، بعد decide را صدا بزن و در یک لایهٔ جدا عمل انتقال منتخب را اجرا کن. داخل ev_FRAME یا select_V دسترسی به دوربین و SPI اضافه نکن. موفقیت camera_open فقط معادل آماده شدن دوربین است. اولین فریم سالم رویداد جدا دارد. اگر هم‌زمان تقاضا پس گرفته شد، فریم را آزاد کن و نمایش نده. جدول Amir_Transitions.csv و صفحه‌های ۳۶، ۴۰ و ۵۱ سند ASM و صفحه‌های ۱۴، ۱۵، ۳۳ و ۴۵ راهنمای رویدادها برای مرور مناسب‌اند.</p>
+<p>در نمونهٔ فعلی فقط یک مصرف‌کننده و یک بار باز کردن دوربین در هر اجرا داریم. خواندن و ارسال همگام است. مهلت یک‌ثانیه‌ای فریم با ساعت یکنواخت، بین فراخوانی‌ها بررسی می‌شود. اگر خود درایور در یک فراخوانی گیر کند، این حلقه نمی‌تواند رأس موعد آن را متوقف کند. زمان‌های سخت شروع و توقف، شناسهٔ نسل، قرنطینه و بازیابی خودکار طرح نهایی در این نمونه اعمال نمی‌شوند. قبل از اضافه کردن زنگ و صدا، خواندن دوربین و ارسال کند SPI را از حلقهٔ تصمیم‌گیری جدا کن. برای پیش‌نمایش، آخرین فریم آماده را در صفی با ظرفیت یک قرار بده. تا پایان ارسال، بافر تحت استفادهٔ LCD را بازنویسی نکن و فریم‌های جلسهٔ قبلی را با شناسهٔ نسل رد کن.</p>
+</section><section id="step8"><h2>۸. عیب‌یابی</h2>
+<table>
+<thead>
+<tr class="header">
+<th>نشانه</th>
+<th>محل بررسی</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>فایل spidev وجود ندارد</td>
+<td>SPI0_M0 و CS0، فعال بودن spidev و نبود تداخل FBTFT روی همان CS</td>
+</tr>
+<tr class="even">
+<td>GPIO 51 مشغول است</td>
+<td>MISO و PWM را روی پایهٔ ۱۶ بررسی کن. اگر GPIO قبلاً export شده، مالک آن را پیدا کن. برنامه مالکیت پایهٔ در حال استفاده را نمی‌گیرد.</td>
+</tr>
+<tr class="odd">
+<td>صفحه فقط روشن است</td>
+<td>زمین مشترک، جهت پین‌ها، جابه‌جایی DC و RST، وصل بودن CS و ترتیب SCL و SDA را چک کن. ابتدا سرعت را به ۴۰۰۰۰۰۰ کاهش بده.</td>
+</tr>
+<tr class="even">
+<td>قرمز و آبی در آزمایش LCD جابه‌جا هستند</td>
+<td>در src/config.h مقدار LCD_MADCTL را از 0x48 به 0x40 عوض کن. دوباره هر دو فایل اجرایی را بساز و بفرست.</td>
+</tr>
+<tr class="odd">
+<td>کل رنگ‌ها نگاتیو هستند</td>
+<td>LCD_INVERT را از ۱ به ۰ تغییر بده. در صورت چرخش ۱۸۰ درجه، با حفظ بیت رنگ، 0x88 را به جای 0x48 امتحان کن.</td>
+</tr>
+<tr class="even">
+<td>rkisp_mainpath دیده نمی‌شود یا سنسور شناسایی نشده</td>
+<td>برق را پیش از بررسی فلت قطع کن. جهت فلت، سازگاری کانکتور، CSI، خروجی dmesg و فایل IQ مربوط به سنسور را کنترل کن. صرف وجود نود ویدیو اثبات شناسایی سنسور نیست.</td>
+</tr>
+<tr class="odd">
+<td>خطای باز کردن دوربین یا Device busy</td>
+<td>وضعیت rkipc، برنامه‌های دیگر، بستهٔ مخصوص Luckfox و فایل‌های IQ را بررسی کن. شمارهٔ دلخواه video را جایگزین نکن.</td>
+</tr>
+<tr class="even">
+<td>فریم‌های اول تیره‌اند</td>
+<td>چند ثانیه برای تنظیم نور فرصت بده. اگر عکس آزمایشی هم تیره است، نور محیط، RKAIQ و فایل‌های IQ را بررسی کن.</td>
+</tr>
+<tr class="odd">
+<td>VIDEO_READY و سپس VIDEO_BAD بدون اولین فریم</td>
+<td>فاصلهٔ زمانی و خروجی کامل را ثبت کن. برای تشخیص، FRAME_GAP_MS را موقتاً از ۱۰۰۰ به ۳۰۰۰ افزایش بده و دوباره بساز.</td>
+</tr>
+<tr class="even">
+<td>عکس کامپیوتر درست است ولی LCD خراب است</td>
+<td>تست پنج رنگ را دوباره اجرا کن. فرکانس، طول سیم، اتصال CS و تنظیمات رنگ پنل را بررسی کن.</td>
+</tr>
+<tr class="odd">
+<td>CMake بسته را پیدا نمی‌کند</td>
+<td>در کامپیوتر دستور زیر را اجرا کن. مسیر والد فایل پیدا شده را به OPENCV_DIR بده.</td>
+</tr>
+<tr class="even">
+<td>فایل هست اما خطای not found یا Exec format error می‌دهد</td>
+<td>با file معماری و مفسر را بررسی کن. باینری ARM با toolchain همان SDK و کتابخانهٔ مناسب Buildroot بساز.</td>
+</tr>
+</tbody>
+</table>
+<pre class="bash"><code>find . -name OpenCVConfig.cmake
+# Example, replace the version and path with the actual one.
+export OPENCV_DIR=&quot;$PWD/opencv-mobile-4.10.0-luckfox-pico/lib/cmake/opencv4&quot;
+bash build.sh</code></pre>
+<p>برای عیب‌یابی در مرحلهٔ بعد کافی است نتیجهٔ تست رنگ، خروجی check.sh و لاگ ترمینال تا اولین خطا را داشته باشی. عکس شخصی لازم نیست.</p>
+</section><section id="step9"><h2>منابع فنی</h2>
+<ul>
+<li><a href="https://files.luckfox.com/wiki/Luckfox-Pico/PDF/SCH/Luckfox%20Pico%20Plus.pdf#page=2">شماتیک Luckfox Pico Plus، صفحهٔ ۲ و کانکتور U3</a></li>
+<li><a href="https://wiki.luckfox.com/Luckfox-Pico-Plus-Mini/Luckfox-Pico-LVGL/">پایه‌های سمت برد برای LCD در مثال رسمی Luckfox، قسمت ۱٫۲٫۱</a></li>
+<li><a href="https://wiki.luckfox.com/Luckfox-Pico-Plus-Mini/Luckfox-config/">تنظیم SPI و CSI</a> و <a href="https://wiki.luckfox.com/Luckfox-Pico-Plus-Mini/GPIO/">شماره‌گذاری GPIO</a></li>
+<li><a href="https://wiki.luckfox.com/Luckfox-Pico-Plus-Mini/CSI-Camera/">اتصال دوربین</a> و <a href="https://wiki.luckfox.com/Luckfox-Pico-Plus-Mini/opencv-mobile/">بستهٔ opencv-mobile مخصوص Luckfox</a></li>
+<li><a href="https://cahamo.delphidabbler.com/resources/round-tft-gc9a01-display">پایه‌های نمایشگر هفت‌پایهٔ GC9A01</a></li>
+<li><a href="https://cdn-learn.adafruit.com/assets/assets/000/135/078/original/GC9A01A.pdf#page=35">دیتاشیت GC9A01، مکث انتقال در صفحهٔ ۳۵</a> و <a href="https://docs.kernel.org/spi/spidev.html">API لینوکس spidev</a></li>
+<li>مقادیر ثبات‌های راه‌اندازی و گامای پنل از پروفایل رایج سازنده با <a href="https://github.com/adafruit/Adafruit_GC9A01A/blob/main/Adafruit_GC9A01A.cpp">مرجع Adafruit GC9A01A</a> تطبیق داده شده‌اند. شرایط پنل‌های سازندگان مختلف ممکن است فرق کند.</li>
+</ul>
+</section><footer><a href="#top">بازگشت به ابتدای راهنما</a></footer></main></body></html>
