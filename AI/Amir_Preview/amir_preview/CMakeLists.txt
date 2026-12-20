@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.13)
+project(amir_preview LANGUAGES C CXX)
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+# Only search the package supplied to build.sh, never the desktop OpenCV.
+find_package(OpenCV CONFIG REQUIRED PATHS "${OpenCV_DIR}" NO_DEFAULT_PATH)
+add_executable(amir src/main.c src/preview.c src/camera.cpp src/lcd.c src/pixels.c src/snapshot.c)
+target_include_directories(amir SYSTEM PRIVATE ${OpenCV_INCLUDE_DIRS})
+target_compile_options(amir PRIVATE -Wall -Wextra)
+target_link_libraries(amir PRIVATE ${OpenCV_LIBS} dl pthread rt m)
