@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 # Run on Linux. No firmware or SDK files are altered.
+SDK="/home/amir/Desktop/luckfox"
+OPENCV_DIR="/home/amir/Desktop/luckfox/opencv-mobile-4.10.0-luckfox-pico/lib/cmake/opencv4"
 set -euo pipefail
 cd "$(dirname "$0")"
 case "${1:-all}" in

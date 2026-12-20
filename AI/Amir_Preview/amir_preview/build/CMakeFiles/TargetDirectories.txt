@@ -1,0 +1,3 @@
+/home/amir/Desktop/intercom/AI/Amir_Preview/amir_preview/build/CMakeFiles/amir.dir
+/home/amir/Desktop/intercom/AI/Amir_Preview/amir_preview/build/CMakeFiles/edit_cache.dir
+/home/amir/Desktop/intercom/AI/Amir_Preview/amir_preview/build/CMakeFiles/rebuild_cache.dir
