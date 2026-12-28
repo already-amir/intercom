@@ -1,0 +1,4 @@
+build*/
+*.rgb565
+*.bmp
+.vscode/

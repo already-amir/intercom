@@ -1,0 +1,1 @@
+/usr/bin/cc -g CMakeFiles/intercom_sim.dir/src/main.c.o CMakeFiles/intercom_sim.dir/src/ui/screens/home_screen.c.o -o intercom_sim  external/lvgl/lib/liblvgl.a -lm /usr/lib/x86_64-linux-gnu/libSDL2.so 

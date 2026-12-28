@@ -1,0 +1,14 @@
+/home/amir/Desktop/intercom/main/build/simulation/CMakeFiles/intercom_sim.dir
+/home/amir/Desktop/intercom/main/build/simulation/CMakeFiles/edit_cache.dir
+/home/amir/Desktop/intercom/main/build/simulation/CMakeFiles/rebuild_cache.dir
+/home/amir/Desktop/intercom/main/build/simulation/CMakeFiles/list_install_components.dir
+/home/amir/Desktop/intercom/main/build/simulation/CMakeFiles/install.dir
+/home/amir/Desktop/intercom/main/build/simulation/CMakeFiles/install/local.dir
+/home/amir/Desktop/intercom/main/build/simulation/CMakeFiles/install/strip.dir
+/home/amir/Desktop/intercom/main/build/simulation/external/lvgl/CMakeFiles/lvgl.dir
+/home/amir/Desktop/intercom/main/build/simulation/external/lvgl/CMakeFiles/edit_cache.dir
+/home/amir/Desktop/intercom/main/build/simulation/external/lvgl/CMakeFiles/rebuild_cache.dir
+/home/amir/Desktop/intercom/main/build/simulation/external/lvgl/CMakeFiles/list_install_components.dir
+/home/amir/Desktop/intercom/main/build/simulation/external/lvgl/CMakeFiles/install.dir
+/home/amir/Desktop/intercom/main/build/simulation/external/lvgl/CMakeFiles/install/local.dir
+/home/amir/Desktop/intercom/main/build/simulation/external/lvgl/CMakeFiles/install/strip.dir
