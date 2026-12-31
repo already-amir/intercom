@@ -65,6 +65,7 @@ add_executable(${APP_TARGET}
     src/main.c
     src/ui/screens/home_screen.c
     src/app/door.c
+    src/app/app.c
     
     ${PLATFORM_SOURCE}
 )
