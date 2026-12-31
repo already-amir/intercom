@@ -435,13 +435,4 @@ CMakeFiles/intercom_sim.dir/src/ui/screens/home_screen.c.o: \
  /home/amir/Desktop/intercom/main/external/lvgl/src/lv_api_map_v8.h \
  /home/amir/Desktop/intercom/main/external/lvgl/src/lv_api_map_v9_0.h \
  /home/amir/Desktop/intercom/main/external/lvgl/src/lv_api_map_v9_1.h \
- /usr/include/stdio.h /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
- /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
- /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
- /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
- /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
- /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
- /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
- /usr/include/x86_64-linux-gnu/bits/floatn.h \
- /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
  /home/amir/Desktop/intercom/main/src/app/door.h

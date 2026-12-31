@@ -3,7 +3,7 @@
 #include "app/door.h"
 #include "ui/screens/home_screen.h"
 
-int main()
+int main(void)
 {
 
     lv_init();
@@ -16,10 +16,12 @@ int main()
         return 1;
     }
     home_screen_create(lv_screen_active());
+    home_screen_render(lock_get_state());
     while (true)
     {
         lv_timer_handler();
         lock_process(lv_tick_get());
+        home_screen_render(lock_get_state());
         platform_delay_ms(5);
     }
 }
