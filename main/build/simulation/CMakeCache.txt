@@ -278,6 +278,9 @@ PKG_CONFIG_ARGN:STRING=
 //pkg-config executable
 PKG_CONFIG_EXECUTABLE:FILEPATH=/usr/bin/pkg-config
 
+//Target platform
+PLATFORM:STRING=simulation
+
 //Value Computed by CMake
 intercom_BINARY_DIR:STATIC=/home/amir/Desktop/intercom/main/build/simulation
 
@@ -470,6 +473,8 @@ FIND_PACKAGE_MESSAGE_DETAILS_PkgConfig:INTERNAL=[/usr/bin/pkg-config][v0.29.2()]
 PKG_CONFIG_ARGN-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: PKG_CONFIG_EXECUTABLE
 PKG_CONFIG_EXECUTABLE-ADVANCED:INTERNAL=1
+//STRINGS property for variable: PLATFORM
+PLATFORM-STRINGS:INTERNAL=simulation;rv1106
 SDL2_CFLAGS:INTERNAL=-D_REENTRANT;-I/usr/include/SDL2
 SDL2_CFLAGS_I:INTERNAL=
 SDL2_CFLAGS_OTHER:INTERNAL=-D_REENTRANT

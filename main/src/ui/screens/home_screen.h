@@ -4,8 +4,4 @@
 
 void home_screen_create(lv_obj_t *parent);
 
-
-
-
-
 #endif

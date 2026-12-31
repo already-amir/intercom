@@ -187,6 +187,30 @@ lvgl/fast:
 	$(MAKE) $(MAKESILENT) -f external/lvgl/CMakeFiles/lvgl.dir/build.make external/lvgl/CMakeFiles/lvgl.dir/build
 .PHONY : lvgl/fast
 
+src/app/door.o: src/app/door.c.o
+.PHONY : src/app/door.o
+
+# target to build an object file
+src/app/door.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/intercom_sim.dir/build.make CMakeFiles/intercom_sim.dir/src/app/door.c.o
+.PHONY : src/app/door.c.o
+
+src/app/door.i: src/app/door.c.i
+.PHONY : src/app/door.i
+
+# target to preprocess a source file
+src/app/door.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/intercom_sim.dir/build.make CMakeFiles/intercom_sim.dir/src/app/door.c.i
+.PHONY : src/app/door.c.i
+
+src/app/door.s: src/app/door.c.s
+.PHONY : src/app/door.s
+
+# target to generate assembly for a file
+src/app/door.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/intercom_sim.dir/build.make CMakeFiles/intercom_sim.dir/src/app/door.c.s
+.PHONY : src/app/door.c.s
+
 src/main.o: src/main.c.o
 .PHONY : src/main.o
 
@@ -210,6 +234,54 @@ src/main.s: src/main.c.s
 src/main.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/intercom_sim.dir/build.make CMakeFiles/intercom_sim.dir/src/main.c.s
 .PHONY : src/main.c.s
+
+src/platform/simulation/platform.o: src/platform/simulation/platform.c.o
+.PHONY : src/platform/simulation/platform.o
+
+# target to build an object file
+src/platform/simulation/platform.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/intercom_sim.dir/build.make CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.o
+.PHONY : src/platform/simulation/platform.c.o
+
+src/platform/simulation/platform.i: src/platform/simulation/platform.c.i
+.PHONY : src/platform/simulation/platform.i
+
+# target to preprocess a source file
+src/platform/simulation/platform.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/intercom_sim.dir/build.make CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.i
+.PHONY : src/platform/simulation/platform.c.i
+
+src/platform/simulation/platform.s: src/platform/simulation/platform.c.s
+.PHONY : src/platform/simulation/platform.s
+
+# target to generate assembly for a file
+src/platform/simulation/platform.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/intercom_sim.dir/build.make CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.s
+.PHONY : src/platform/simulation/platform.c.s
+
+src/platform/simulation/relay.o: src/platform/simulation/relay.c.o
+.PHONY : src/platform/simulation/relay.o
+
+# target to build an object file
+src/platform/simulation/relay.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/intercom_sim.dir/build.make CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.o
+.PHONY : src/platform/simulation/relay.c.o
+
+src/platform/simulation/relay.i: src/platform/simulation/relay.c.i
+.PHONY : src/platform/simulation/relay.i
+
+# target to preprocess a source file
+src/platform/simulation/relay.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/intercom_sim.dir/build.make CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.i
+.PHONY : src/platform/simulation/relay.c.i
+
+src/platform/simulation/relay.s: src/platform/simulation/relay.c.s
+.PHONY : src/platform/simulation/relay.s
+
+# target to generate assembly for a file
+src/platform/simulation/relay.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/intercom_sim.dir/build.make CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.s
+.PHONY : src/platform/simulation/relay.c.s
 
 src/ui/screens/home_screen.o: src/ui/screens/home_screen.c.o
 .PHONY : src/ui/screens/home_screen.o
@@ -249,9 +321,18 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... intercom_sim"
 	@echo "... lvgl"
+	@echo "... src/app/door.o"
+	@echo "... src/app/door.i"
+	@echo "... src/app/door.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/platform/simulation/platform.o"
+	@echo "... src/platform/simulation/platform.i"
+	@echo "... src/platform/simulation/platform.s"
+	@echo "... src/platform/simulation/relay.o"
+	@echo "... src/platform/simulation/relay.i"
+	@echo "... src/platform/simulation/relay.s"
 	@echo "... src/ui/screens/home_screen.o"
 	@echo "... src/ui/screens/home_screen.i"
 	@echo "... src/ui/screens/home_screen.s"

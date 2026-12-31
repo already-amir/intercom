@@ -1,6 +1,12 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/intercom_sim.dir/src/app/door.c.o"
+  "CMakeFiles/intercom_sim.dir/src/app/door.c.o.d"
   "CMakeFiles/intercom_sim.dir/src/main.c.o"
   "CMakeFiles/intercom_sim.dir/src/main.c.o.d"
+  "CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.o"
+  "CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.o.d"
+  "CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.o"
+  "CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.o.d"
   "CMakeFiles/intercom_sim.dir/src/ui/screens/home_screen.c.o"
   "CMakeFiles/intercom_sim.dir/src/ui/screens/home_screen.c.o.d"
   "intercom_sim"

@@ -97,21 +97,69 @@ CMakeFiles/intercom_sim.dir/src/ui/screens/home_screen.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/intercom_sim.dir/src/ui/screens/home_screen.c.s"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/amir/Desktop/intercom/main/src/ui/screens/home_screen.c -o CMakeFiles/intercom_sim.dir/src/ui/screens/home_screen.c.s
 
+CMakeFiles/intercom_sim.dir/src/app/door.c.o: CMakeFiles/intercom_sim.dir/flags.make
+CMakeFiles/intercom_sim.dir/src/app/door.c.o: ../../src/app/door.c
+CMakeFiles/intercom_sim.dir/src/app/door.c.o: CMakeFiles/intercom_sim.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/amir/Desktop/intercom/main/build/simulation/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/intercom_sim.dir/src/app/door.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/intercom_sim.dir/src/app/door.c.o -MF CMakeFiles/intercom_sim.dir/src/app/door.c.o.d -o CMakeFiles/intercom_sim.dir/src/app/door.c.o -c /home/amir/Desktop/intercom/main/src/app/door.c
+
+CMakeFiles/intercom_sim.dir/src/app/door.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/intercom_sim.dir/src/app/door.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/amir/Desktop/intercom/main/src/app/door.c > CMakeFiles/intercom_sim.dir/src/app/door.c.i
+
+CMakeFiles/intercom_sim.dir/src/app/door.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/intercom_sim.dir/src/app/door.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/amir/Desktop/intercom/main/src/app/door.c -o CMakeFiles/intercom_sim.dir/src/app/door.c.s
+
+CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.o: CMakeFiles/intercom_sim.dir/flags.make
+CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.o: ../../src/platform/simulation/platform.c
+CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.o: CMakeFiles/intercom_sim.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/amir/Desktop/intercom/main/build/simulation/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.o -MF CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.o.d -o CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.o -c /home/amir/Desktop/intercom/main/src/platform/simulation/platform.c
+
+CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/amir/Desktop/intercom/main/src/platform/simulation/platform.c > CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.i
+
+CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/amir/Desktop/intercom/main/src/platform/simulation/platform.c -o CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.s
+
+CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.o: CMakeFiles/intercom_sim.dir/flags.make
+CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.o: ../../src/platform/simulation/relay.c
+CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.o: CMakeFiles/intercom_sim.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/amir/Desktop/intercom/main/build/simulation/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.o -MF CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.o.d -o CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.o -c /home/amir/Desktop/intercom/main/src/platform/simulation/relay.c
+
+CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/amir/Desktop/intercom/main/src/platform/simulation/relay.c > CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.i
+
+CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/amir/Desktop/intercom/main/src/platform/simulation/relay.c -o CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.s
+
 # Object files for target intercom_sim
 intercom_sim_OBJECTS = \
 "CMakeFiles/intercom_sim.dir/src/main.c.o" \
-"CMakeFiles/intercom_sim.dir/src/ui/screens/home_screen.c.o"
+"CMakeFiles/intercom_sim.dir/src/ui/screens/home_screen.c.o" \
+"CMakeFiles/intercom_sim.dir/src/app/door.c.o" \
+"CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.o" \
+"CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.o"
 
 # External object files for target intercom_sim
 intercom_sim_EXTERNAL_OBJECTS =
 
 intercom_sim: CMakeFiles/intercom_sim.dir/src/main.c.o
 intercom_sim: CMakeFiles/intercom_sim.dir/src/ui/screens/home_screen.c.o
+intercom_sim: CMakeFiles/intercom_sim.dir/src/app/door.c.o
+intercom_sim: CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.o
+intercom_sim: CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.o
 intercom_sim: CMakeFiles/intercom_sim.dir/build.make
 intercom_sim: external/lvgl/lib/liblvgl.a
 intercom_sim: /usr/lib/x86_64-linux-gnu/libSDL2.so
 intercom_sim: CMakeFiles/intercom_sim.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/amir/Desktop/intercom/main/build/simulation/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking C executable intercom_sim"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/amir/Desktop/intercom/main/build/simulation/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking C executable intercom_sim"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/intercom_sim.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

@@ -8,7 +8,10 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/amir/Desktop/intercom/main/src/app/door.c" "CMakeFiles/intercom_sim.dir/src/app/door.c.o" "gcc" "CMakeFiles/intercom_sim.dir/src/app/door.c.o.d"
   "/home/amir/Desktop/intercom/main/src/main.c" "CMakeFiles/intercom_sim.dir/src/main.c.o" "gcc" "CMakeFiles/intercom_sim.dir/src/main.c.o.d"
+  "/home/amir/Desktop/intercom/main/src/platform/simulation/platform.c" "CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.o" "gcc" "CMakeFiles/intercom_sim.dir/src/platform/simulation/platform.c.o.d"
+  "/home/amir/Desktop/intercom/main/src/platform/simulation/relay.c" "CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.o" "gcc" "CMakeFiles/intercom_sim.dir/src/platform/simulation/relay.c.o.d"
   "/home/amir/Desktop/intercom/main/src/ui/screens/home_screen.c" "CMakeFiles/intercom_sim.dir/src/ui/screens/home_screen.c.o" "gcc" "CMakeFiles/intercom_sim.dir/src/ui/screens/home_screen.c.o.d"
   )
 
