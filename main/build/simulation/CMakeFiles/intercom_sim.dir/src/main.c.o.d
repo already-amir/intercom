@@ -434,6 +434,6 @@ CMakeFiles/intercom_sim.dir/src/main.c.o: \
  /home/amir/Desktop/intercom/main/external/lvgl/src/lv_api_map_v9_0.h \
  /home/amir/Desktop/intercom/main/external/lvgl/src/lv_api_map_v9_1.h \
  /home/amir/Desktop/intercom/main/src/hal/platform.h \
- /home/amir/Desktop/intercom/main/src/app/door.h \
  /home/amir/Desktop/intercom/main/src/ui/screens/home_screen.h \
- /home/amir/Desktop/intercom/main/src/app/door.h
+ /home/amir/Desktop/intercom/main/src/app/app.h \
+ /home/amir/Desktop/intercom/main/src/app/app.h

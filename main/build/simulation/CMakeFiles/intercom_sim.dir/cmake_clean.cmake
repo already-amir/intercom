@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/intercom_sim.dir/src/app/app.c.o"
+  "CMakeFiles/intercom_sim.dir/src/app/app.c.o.d"
   "CMakeFiles/intercom_sim.dir/src/app/door.c.o"
   "CMakeFiles/intercom_sim.dir/src/app/door.c.o.d"
   "CMakeFiles/intercom_sim.dir/src/main.c.o"

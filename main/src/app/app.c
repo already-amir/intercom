@@ -3,10 +3,8 @@
 
 
 int app_init(void){
-    if (lock_init() != 0)
-    {
-        return 1;
-    }
+   
+    return lock_init();
 }
 
 void app_process(uint32_t now_ms){
@@ -14,12 +12,12 @@ void app_process(uint32_t now_ms){
 
 }
 
-app_result_t app_request_unlock(void){
-    lock_state_t state=lock_get_state();
-    switch (state)
+    app_result_t app_request_unlock(void){
+    
+    switch (lock_get_state())
     {
     case LOCK_IDLE:
-        if(lock_request_unlock()!=0){
+        if(lock_request_unlock()==0){
             return APP_RESULT_OK;
         }
         else{
@@ -43,41 +41,31 @@ app_result_t app_request_unlock(void){
 
 app_view_t app_get_view(void)
 {
+    app_view_t view = {
+        .lock_status = APP_LOCK_UNKNOWN,
+        .unlock_enabled = false
+    };
 
-    
-
-    app_view_t view;
-    lock_state_t state = lock_get_state();
-
-    app_lock_status_t app_state;
-    bool unlock_enabled;
-
-    switch (state)
+    switch (lock_get_state())
     {
     case LOCK_IDLE:
-        app_state=APP_LOCK_READY;
-        unlock_enabled=true;
+        view.lock_status = APP_LOCK_READY;
+        view.unlock_enabled = true;
         break;
-        
 
     case LOCK_REQUESTED:
-        app_state=APP_LOCK_PENDING;
-        unlock_enabled=false;
+        view.lock_status = APP_LOCK_PENDING;
         break;
-        
+
     case LOCK_ACTIVE:
-        app_state=APP_LOCK_ACTIVE;
-        unlock_enabled=false;
+        view.lock_status = APP_LOCK_ACTIVE;
         break;
 
     case LOCK_ERROR:
-        app_state=APP_LOCK_ERROR;
-        unlock_enabled=false;
+        view.lock_status = APP_LOCK_ERROR;
         break;
-    
+
     default:
-        app_state=APP_LOCK_UNKNOWN;
-        unlock_enabled=false;
         break;
     }
 

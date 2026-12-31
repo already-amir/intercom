@@ -13,7 +13,7 @@ typedef enum {
     APP_LOCK_UNKNOWN
 
 }app_lock_status_t;
-app_lock_status_t app_lock_status;
+
 
 typedef enum{
     APP_RESULT_OK,
@@ -21,7 +21,7 @@ typedef enum{
     APP_RESULT_DENIED,
     APP_RESULT_ERROR
 }app_result_t;
-app_result_t app_result;
+
 
 typedef struct {
     app_lock_status_t lock_status;
@@ -38,7 +38,7 @@ typedef struct {
 
 
 }app_view_t;
-app_view_t app_view;
+
 
 int app_init(void);
 

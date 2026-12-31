@@ -187,6 +187,30 @@ lvgl/fast:
 	$(MAKE) $(MAKESILENT) -f external/lvgl/CMakeFiles/lvgl.dir/build.make external/lvgl/CMakeFiles/lvgl.dir/build
 .PHONY : lvgl/fast
 
+src/app/app.o: src/app/app.c.o
+.PHONY : src/app/app.o
+
+# target to build an object file
+src/app/app.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/intercom_sim.dir/build.make CMakeFiles/intercom_sim.dir/src/app/app.c.o
+.PHONY : src/app/app.c.o
+
+src/app/app.i: src/app/app.c.i
+.PHONY : src/app/app.i
+
+# target to preprocess a source file
+src/app/app.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/intercom_sim.dir/build.make CMakeFiles/intercom_sim.dir/src/app/app.c.i
+.PHONY : src/app/app.c.i
+
+src/app/app.s: src/app/app.c.s
+.PHONY : src/app/app.s
+
+# target to generate assembly for a file
+src/app/app.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/intercom_sim.dir/build.make CMakeFiles/intercom_sim.dir/src/app/app.c.s
+.PHONY : src/app/app.c.s
+
 src/app/door.o: src/app/door.c.o
 .PHONY : src/app/door.o
 
@@ -321,6 +345,9 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... intercom_sim"
 	@echo "... lvgl"
+	@echo "... src/app/app.o"
+	@echo "... src/app/app.i"
+	@echo "... src/app/app.s"
 	@echo "... src/app/door.o"
 	@echo "... src/app/door.i"
 	@echo "... src/app/door.s"

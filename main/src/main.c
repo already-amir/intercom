@@ -1,6 +1,5 @@
 #include <lvgl.h>
 #include "hal/platform.h"
-#include "app/door.h"
 #include "ui/screens/home_screen.h"
 #include "app/app.h"
 int main(void)
@@ -12,7 +11,7 @@ int main(void)
         return 1;
     }
 
-    if (!app_init())
+    if (app_init()!=0)
     {
         return 1;
     }

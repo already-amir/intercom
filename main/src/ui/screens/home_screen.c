@@ -1,5 +1,5 @@
 #include "home_screen.h"
-#include "app/door.h"
+
 
 typedef struct
 {
@@ -49,41 +49,47 @@ void home_screen_create(lv_obj_t *parent)
 
 void home_screen_render(const app_view_t *view)
 {
-    app_lock_status_t state =view->lock_status;
-
-    if (home.rendered && home.last_view.lock_status==state){
-        
+    if (home.rendered &&
+        home.last_view.lock_status == view->lock_status &&
+        home.last_view.unlock_enabled == view->unlock_enabled)
+    {
         return;
     }
 
-
-    bool button_disabled;
     const char *status_text;
 
-    switch (state)
+    switch (view->lock_status)
     {
-    case LOCK_IDLE:
+    case APP_LOCK_READY:
         status_text = "Ready";
         break;
-    case LOCK_REQUESTED:
+
+    case APP_LOCK_PENDING:
         status_text = "Unlock requested";
         break;
-    case LOCK_ACTIVE:
+
+    case APP_LOCK_ACTIVE:
         status_text = "Unlock pulse active";
         break;
-    case LOCK_ERROR:
+
+    case APP_LOCK_ERROR:
         status_text = "Lock error";
         break;
 
+    case APP_LOCK_UNKNOWN:
     default:
         status_text = "Unknown state";
         break;
     }
 
-    lv_obj_set_state(home.unlock_button,LV_STATE_DISABLED,view->unlock_enabled);
+    lv_obj_set_state(
+        home.unlock_button,
+        LV_STATE_DISABLED,
+        !view->unlock_enabled
+    );
+
     lv_label_set_text(home.status_label, status_text);
-    
-    home.last_view.lock_status=state;
-    home.rendered=true;
-    
+
+    home.last_view = *view;
+    home.rendered = true;
 }
